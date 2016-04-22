@@ -12,3 +12,15 @@ The file needs to have two columns.  It does not need to have a header row.  The
 Example of a definition file below
 ![Definition File Example](https://raw.githubusercontent.com/beckerben/TableauDefinitionImportUtility/master/Misc/Images/DefinitionsFile.png)
 
+Now that you have your file and inputs, you can launch the application exe.  
+![Tableau Definition Import Utility]
+(https://raw.githubusercontent.com/beckerben/TableauDefinitionImportUtility/master/Misc/Images/Application.png)
+
+The utility is self explanatory for the most part.  Simply browse to your files, verify the delimiters used for the column separator and enclosure and choose whether to overwrite existing tooltip text that may already exist in the Tableau workbook with what is in the definition file.  Click the "Import" button and the help text will be merged matching on the column name stored within the Tableau workbook.  Note: The match is not on the friendly name but on the actual database column name.  It is not case sensitive so no need to worry about the case used within the definition CSV file.  A loose match is also made where the same column name may exist but Tableau aliases it with parenthesis to separate distinguish it. This happens with PK / FK where the same "ID" field name exist in a parent and child table, the utility will account for that and recognize these as the same column.
+
+The original Tableau workbook file is left as is and a new Tableau workbook is created in the same directory as the original workbook with a suffix of ".imported".  To view it, simply rename it and open it within Tableau.
+
+The following image shows an example of the XML blocks that contain the actual tooltip text within the Tableau workbook:
+![Tableau Tooltip XML](https://raw.githubusercontent.com/beckerben/TableauDefinitionImportUtility/master/Misc/Images/TableauXML.png)
+
+If you have questions or issues, feel free to log an issue in the issue log within github.  Hopefully this utility is useful to others!
