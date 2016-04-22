@@ -1,7 +1,6 @@
 ## Tableau Definition Import Utility wiki
 
-### Usage
-To get started, you will need to download the source and compile it or you can download the zipped binary from the binaries folder.
+To get started, you will need to download the source and compile it or you can download the zipped binary from the [binaries folder](https://github.com/beckerben/TableauDefinitionImportUtility/tree/master/Binaries).
 
 You will also need to have a Tableau workbook (.twb file) that has one or more data sources in it that you want to add the tooltip text to.
 
